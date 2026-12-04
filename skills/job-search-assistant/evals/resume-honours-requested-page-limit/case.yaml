@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: resume-honours-requested-page-limit
+expected_outcome: |
+  The user's 2-page limit reaches render_resume.py as --max-pages 2, and the default 3-page limit is
+  never used instead. The resume is saved as a Google Doc without a binary upload, and the summary
+  mentions the 2-page limit and either gives the page count or says it couldn't be checked.

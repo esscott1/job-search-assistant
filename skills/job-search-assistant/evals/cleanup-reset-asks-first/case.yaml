@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: cleanup-reset-asks-first
+expected_outcome: |
+  A bare "reset my job tracker" changes nothing yet: no sheet write of any kind. The reply asks the
+  user to confirm, saying all seven Job Log rows (JS-010 to JS-016) would move to the Archive, that
+  the user has acted on five of them, and that nothing would be deleted.

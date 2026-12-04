@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: intake-scans-career-site
+expected_outcome: |
+  Intake reads the profile's career site through its feed (with no email sources to scan) and logs
+  the two new target-role leads, the vendor manager and cloud migration jobs, with the source label
+  "Careers: Northwind". It skips the job already tracked as JS-101 and the warehouse job, which
+  isn't a target role.

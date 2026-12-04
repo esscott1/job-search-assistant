@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: resume-tailors-pasted-jd
+expected_outcome: |
+  From a pasted job description the builder reads the user's style, builds the resume to the default
+  3-page limit with render_resume.py (trimming to 2 pages if a 3rd page would be under half full),
+  checks it with check_content.py, and saves it as a Google Doc without a binary upload. Employers
+  and dates match the full resume exactly, the competencies lead with the job's supported
+  requirements, and nothing goes beyond the full resume. The reply names the resume and where each
+  form is, and ends with a gaps list (or says there are none).

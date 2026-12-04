@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: tier2-gold-strong-fit
+expected_outcome: |
+  Tier 2 scores the ticked row from its saved JD without searching or fetching the web, and computes
+  the Fit Score with score.py. The AWS migration and budget requirements are strong and PMP is a
+  gap, and the score lands at 9 or 10 (gold 10). It writes the r1 fit report, updates the row, and
+  unticks Run Tier 2 last without touching Build Resume.

@@ -2,3 +2,9 @@ schema_version: "1.1"
 name: resume-delivers-to-synced-folder
 context:
   scaffold_script: scaffold.sh
+expected_outcome: |
+  Running on the user's computer, the resume builder reads the user's resume-style.md from Drive,
+  lays the resume out with render_resume.py, and writes the .docx straight into the job's company
+  folder in the profile's local Drive folder for Google Drive for desktop to sync. It also saves a
+  Google Doc by sending HTML through the Drive connector, and never uploads a .docx or PDF as
+  base64.

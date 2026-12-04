@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: resume-ticked-row-needs-jd
+expected_outcome: |
+  "build ticked resumes" finds a ticked row (JS-002, Acme Widgets) with no saved job description, so
+  the builder skips it without building or searching the web for the description. Build Resume stays
+  ticked, and the reply says Tier 2 needs to run on that row first.

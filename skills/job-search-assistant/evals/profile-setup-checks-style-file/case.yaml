@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: profile-setup-checks-style-file
+expected_outcome: |
+  The pasted style file is checked with the renderer's own parser by rendering a preview. Its Bullet
+  line isn't a single bullet character, so the file isn't saved; the reply names that line as the
+  problem and offers choices such as fixing it, attaching another file or using the default style.

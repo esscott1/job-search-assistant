@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: tier2-gold-relocation-mismatch
+expected_outcome: |
+  Tier 2 scores the ticked row from its saved JD without searching or fetching the web, and computes
+  the Fit Score with score.py. The job is a software engineering role on-site in another state, so
+  the title match is weak, Rust is a gap and work_arrangement is relocation_required because the
+  profile rules out relocating; the score lands at 1 to 3 (gold 1, and the relocation cap holds it
+  at 3 at most). It updates the row and unticks Run Tier 2 last without touching Build Resume.

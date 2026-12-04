@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: intake-nothing-to-scan
+expected_outcome: |
+  The profile has no email sources and no career sites, so intake writes nothing to the tracker and
+  says there's nothing to scan.

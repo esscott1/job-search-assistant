@@ -36,6 +36,7 @@ claude plugin eval skills/job-search-assistant --trust-plugin --no-publish --out
 ```
 evals/
   <case>/
+    case.yaml              the case's name, what a good run looks like (expected_outcome), and any context settings
     prompt.md              the request, with frontmatter (tags, runs, max_turns, plugins)
     graders/*.md           one check per file
     gstub/                 only for cases that touch Google Drive or Sheets (see below)
@@ -45,6 +46,8 @@ evals/
   build_mocks.py           builds mocks/ and each case's mocks/ and gstub/ from fixtures/
   test_eval_fixtures.py    checks the mocks are current and the gold answers match the graders (CI, no model calls)
 ```
+
+**`case.yaml`.** Every case has one: `schema_version: "1.1"`, a `name` that matches the folder, and an `expected_outcome` that says in plain words what a good run does and doesn't do, so a reader doesn't have to piece it together from the graders. It describes the graders and doesn't replace them: when a grader is added or changed, update `expected_outcome` in the same PR. `test_eval_fixtures.py` fails if a case has no `case.yaml` or its name doesn't match.
 
 **Graders.** Prefer deterministic checks, and use an LLM judge only where judgement is the point:
 - `tool_used` with `min`/`max`: a tool was or wasn't called, for example `update_values` `max: 0` for "wrote nothing".

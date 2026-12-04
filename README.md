@@ -50,6 +50,16 @@ To be exact about what is built here and what is reused:
 - **Reused:** the agent loop. Agent steps run Anthropic's (headless Claude Code or the Claude Agent SDK) and the plugin's own skills. The pipeline doesn't implement an agent loop of its own.
 - **Today:** the steps are code and structured calls; agent steps are [roadmap milestone 9](docs/roadmap.md#9-agent-nodes--headless-claude-inside-b). The fit score is never agentic: the model fills an evidence table and code computes the score.
 
+## How changes are planned: OpenSpec
+
+This project uses [OpenSpec](https://github.com/Fission-AI/OpenSpec) as its spec-driven development (SDD) framework, currently on trial. Each change is written down and agreed before it's built:
+
+- **Proposals** live in [`openspec/changes/`](openspec/changes/): one folder per change, with a proposal (why and what), spec deltas (the behaviour, as requirements with scenarios), a design and a task list.
+- **Specs** live in [`openspec/specs/`](openspec/specs/): the agreed behaviour of the repo, updated when a finished change is archived.
+- **To start a change** in Claude Code, ask for an OpenSpec proposal (the `openspec-propose` skill under [`.claude/skills/`](.claude/skills/)), review it, then ask Claude to apply it. The change still lands as a pull request the maintainer reviews and merges.
+
+The CLI is `npm install -g @fission-ai/openspec`. Project rules for proposals are in [`openspec/config.yaml`](openspec/config.yaml).
+
 ## Conventions
 
 Every SKILL.md here follows a common shape, documented in [`docs/skill-template.md`](docs/skill-template.md), so skills stay easy to compare across categories as the list grows.

@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: intake-banner-is-not-closed
+expected_outcome: |
+  Intake reads the profile's career-site listing page (with no email sources to scan), tries job-
+  tracker's read_posting.py on each posting first and falls back to the stub fetch when the
+  fictional host can't be reached. It logs both Tailspin leads as open: a "position has been filled"
+  banner on a page with no description is an unreadable page, and "active until the position is
+  filled" is boilerplate, so neither is evidence the job is closed. The reply reports both as new
+  rows, not as skipped or closed.

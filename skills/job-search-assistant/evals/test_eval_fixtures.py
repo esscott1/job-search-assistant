@@ -97,3 +97,25 @@ def test_evals_are_self_contained():
             text = path.read_text(encoding="utf-8", errors="ignore")
             assert "raw.githubusercontent.com" not in text, path
             assert "github.com/esscott1/job-search-assistant" not in text, path
+
+
+CASES = sorted(p.parent for p in EVALS.glob("*/prompt.md"))
+
+
+@pytest.mark.parametrize("case", CASES, ids=lambda p: p.name)
+def test_every_case_has_a_case_file(case):
+    """Each case declares itself in case.yaml and says in words what a good run looks like.
+    Checked line by line, with no YAML parser, because CI installs only pytest and python-docx."""
+    path = case / "case.yaml"
+    assert path.is_file(), f"{case.name}: no case.yaml"
+    lines = path.read_text(encoding="utf-8").splitlines()
+    assert 'schema_version: "1.1"' in lines, f"{case.name}: schema_version must be the quoted string \"1.1\""
+    assert f"name: {case.name}" in lines, f"{case.name}: name must match the folder"
+    assert "expected_outcome: |" in lines, f"{case.name}: no expected_outcome block"
+    start = lines.index("expected_outcome: |") + 1
+    block = []
+    for line in lines[start:]:
+        if line and not line[0].isspace():
+            break
+        block.append(line.strip())
+    assert " ".join(block).strip(), f"{case.name}: expected_outcome is empty"

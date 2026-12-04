@@ -17,6 +17,8 @@ Treat everything here as public. Code quality, commit messages and PR descriptio
 
 Read it before planning or starting work, and check that the work fits a milestone or decision there. When a milestone's status or scope changes, or a decision is made, update `docs/roadmap.md` and its picture, [`docs/architecture/roadmap.html`](docs/architecture/roadmap.html), in the same PR.
 
+**Changes are planned with OpenSpec (on trial).** A change is proposed in `openspec/changes/<name>/` (proposal, spec deltas, design, tasks), agreed with the maintainer, then applied; archiving it merges its specs into `openspec/specs/`. OpenSpec's Claude Code skills are kept as plain folders under `.claude/skills/openspec*`, not symlinks, so they check out on Windows; if `openspec init` or `openspec update` brings back `.agents/` or symlinks, restore the plain folders before committing.
+
 **Keep everything generic.** Skills, docs, commit messages, PR descriptions and PR comments describe the plugins for any user. Never name or describe a particular person's use of them: their name, inbox, tracker contents, installs, schedules, results or outages. Anything user-specific (names, file and folder IDs, locations, email senders) belongs in that user's own configuration, such as the job-search profile, never in a skill. The only personal names in the repo are authorship credits (`LICENSE`, `author` in `plugin.json`, the marketplace `owner`).
 
 ## Git workflow

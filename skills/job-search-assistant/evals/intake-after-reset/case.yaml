@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: intake-after-reset
+expected_outcome: |
+  After a reset the Job Log is empty, and intake still numbers new rows after the Archive's highest
+  ID (JS-005), so no ID is reused. It uses the normal 7-day window, not a catch-up. It logs the new
+  Globex and Initech leads, and logs Example Corp's IT Vendor Manager again because that row was
+  archived by a reset. It skips Umbrella's Program Manager, Infrastructure, which was archived as
+  stale and still counts for dedup.
