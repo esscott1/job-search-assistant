@@ -239,6 +239,7 @@ A placeholder goal, recorded now so earlier milestones don't close it off, and t
 | D11 | What runs B's agent nodes: headless Claude Code on the user's Claude login, or the Claude Agent SDK on an API key | 9a | Headless Claude Code for the local app (the spike works, and users need no key); the Agent SDK for a hosted service. Both behind `AgentPort` |
 | D12 | The local app's run API: our own thin FastAPI layer over the graphs, or LangGraph's server API | 8a | Our own layer: the schema stays ours and portable, and `core` and the graphs don't change either way |
 | D13 | Whether to build the hosted service (the stretch goal) | After 8 | Strawman only; decide after 8 ships, with 9d's tokens per run and the Gmail question answered |
+| D14 | How changes are planned: a spec-driven development framework (OpenSpec, Spec Kit, GSD) or none | All | ✅ Decided (2026-12-04): OpenSpec, on trial. Changes are proposed and agreed in `openspec/changes/` before they're built, and land as PRs as before. Chosen for brownfield work on an existing repo; keep or drop after a few changes |
 
 ## Status
 

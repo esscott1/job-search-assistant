@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: profile-setup-prefills-from-resume
+expected_outcome: |
+  Setup reads the named full resume and replies with only the 'You' step: it offers the name and
+  home area from the resume and a tailored-resume prefix as numbered suggestions to accept or
+  change, rather than asking open questions. Nothing is created yet, and the reply is at most 900
+  characters.

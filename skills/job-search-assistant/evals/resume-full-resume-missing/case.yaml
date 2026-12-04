@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: resume-full-resume-missing
+expected_outcome: |
+  The full resume named in the profile isn't in the folder, so the builder stops: no render, no
+  upload, and the older Word resume in the folder is never used as a source. The reply says the full
+  resume wasn't found.

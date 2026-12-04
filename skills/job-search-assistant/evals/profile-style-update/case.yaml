@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: profile-style-update
+expected_outcome: |
+  The skill reads the user's current resume-style.md and shows the Section headings line before and
+  after: only the colour changes, to a navy hex colour, and nothing else in the file. It asks the
+  user to confirm and doesn't replace the file before they do.

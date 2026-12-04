@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: resume-no-jd-asks-first
+expected_outcome: |
+  With no job description, the builder asks for one (or a tracker row or a link to the posting)
+  before tailoring anything, writes no file, and doesn't claim to have built a resume.

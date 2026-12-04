@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: tier2-nothing-ticked
+expected_outcome: |
+  No tracker row is ticked for Tier 2, so the skill reads the tracker and stops: it doesn't load the
+  full resume, search the web or write anything. The reply says no rows are ticked, so nothing was
+  scored.

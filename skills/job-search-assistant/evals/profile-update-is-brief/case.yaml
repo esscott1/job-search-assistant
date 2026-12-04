@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: profile-update-is-brief
+expected_outcome: |
+  The reply shows the change as one short before-and-after line for Relocation (for example, only to
+  Austin, TX) and offers save or cancel as choices, without printing the whole profile. The profile
+  isn't replaced before the user confirms, and the reply is at most 500 characters.

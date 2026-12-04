@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: tier2-borderline-required-half-met
+expected_outcome: |
+  Tier 2 scores the ticked row from its saved JD without searching or fetching the web, and computes
+  the Fit Score with score.py. Exactly half the required items are met: the budget is strong, Azure
+  is partial or none because the resume shows AWS, people management is partial because the resume
+  shows fewer years than asked, and SAP is a gap. The fewer-than-half cap must not apply, so the
+  score lands at 6 to 8 (gold 7). The role is remote. It writes the r1 fit report, updates the row,
+  and unticks Run Tier 2 last without touching Build Resume.

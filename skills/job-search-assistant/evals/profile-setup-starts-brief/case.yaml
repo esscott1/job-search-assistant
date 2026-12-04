@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: profile-setup-starts-brief
+expected_outcome: |
+  A bare "set up my job search" gets one short question: which Google Drive folder to use, as a
+  numbered list of choices (such as a folder it found, or creating a new one) that the user can
+  answer with a number or their own text. No preamble, nothing created, and the reply is at most 700
+  characters.

@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: cleanup-reset-archives-everything
+expected_outcome: |
+  The user asks for a reset and confirms it up front, so cleanup moves every Job Log row (JS-010 to
+  JS-016) to the Archive without asking again, including rows weekly cleanup would keep (a Submitted
+  status, a tailored resume). Each row gets Archive Reason "reset", adding that column because this
+  older Archive lacks it, and the rows move in an update_spreadsheet batch tied to the revision it
+  read. Nothing in Drive is created, changed or trashed. The reply says the seven rows were moved,
+  the Job Log is empty, and nothing was deleted.

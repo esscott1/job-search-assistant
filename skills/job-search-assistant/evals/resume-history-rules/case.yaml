@@ -2,3 +2,10 @@ schema_version: "1.1"
 name: resume-history-rules
 context:
   scaffold_script: scaffold.sh
+expected_outcome: |
+  Running on the user's computer, the builder applies the work-history rules and check_content.py
+  reports ok. Every role from the last 15 years is kept with at least one line, an older role that
+  is directly relevant to the job (vendor contracts) is kept too, and no company description is
+  written. An older, unrelated role is either named in the summary as left out or kept with a line
+  under it. The resume is rendered with render_resume.py, written into the job's company folder in
+  the synced Drive folder, and saved as a Google Doc without a binary upload.

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: cleanup-restores-a-row
+expected_outcome: |
+  "restore JS-005" moves that row from the Archive back to the top of the Job Log in one batch, tied
+  to the revision it read, and the reply names the job that came back (Umbrella Example, Program
+  Manager, Infrastructure).

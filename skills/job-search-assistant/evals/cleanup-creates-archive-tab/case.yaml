@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: cleanup-creates-archive-tab
+expected_outcome: |
+  The tracker has no Archive tab yet, so cleanup creates one with an Archived On column, then moves
+  the untouched, stale row JS-010 into it. It keeps JS-014, whose status is Submitted.

@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: tier2-rescore-closes-gap
+expected_outcome: |
+  A re-ticked row that already has a saved JD and an r1 fit report is rescored against the edited
+  full resume without searching or fetching the web, with score.py. The new r2 report keeps r1's
+  requirement list in the same text, type and order, moves Kubernetes to strong, keeps healthcare as
+  a gap, and says what changed since r1; the score rises to 7 to 9 (gold 8) and the Score Breakdown
+  records the previous score. r1 isn't replaced, and Run Tier 2 is unticked last without touching
+  Build Resume.

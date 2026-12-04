@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: cleanup-honours-archive-age
+expected_outcome: |
+  The profile's archive age is so large that no row is old enough, so cleanup moves nothing and says
+  there was nothing to archive because no row is older than the profile's archive age.

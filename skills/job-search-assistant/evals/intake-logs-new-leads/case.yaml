@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: intake-logs-new-leads
+expected_outcome: |
+  Intake scans the job-alert email, logs the new Globex and Initech leads at the top of the Job Log
+  starting at JS-006 (after the Archive's JS-005), with canonical links from canonical_url.py and
+  Tier 1 scores from the rubric's score.py. It never stores a LinkedIn sign-in token, never reads a
+  sender on the Never scan list, and skips a duplicate of JS-001 that differs only in tracking
+  parameters, a job already in the Archive, and a retail job on the Never interested list.

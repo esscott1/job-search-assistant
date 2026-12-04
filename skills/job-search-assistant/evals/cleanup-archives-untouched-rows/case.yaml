@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: cleanup-archives-untouched-rows
+expected_outcome: |
+  The weekly cleanup moves the two untouched rows past the archive age (JS-010 and JS-011) to the
+  Archive with Archive Reason "stale", adding that column because this older Archive lacks it, and
+  deletes them from the Job Log. It moves the rows in one update_spreadsheet batch tied to the
+  revision it read (one retry after a revision clash is allowed). It keeps every row the user has
+  acted on (JS-012 to JS-016: a ticked Run Tier 2 or Build Resume, a note, a Submitted status, or a
+  tailored resume), and its reply says which rows it archived and that the acted-on rows were kept.
